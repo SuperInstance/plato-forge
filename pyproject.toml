@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plato-forge"
+version = "0.2.0"
+description = "GPU-accelerated training on knowledge tiles"
+requires-python = ">=3.8"
+dependencies = [
+    "torch",
+    "transformers",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
